@@ -1,20 +1,27 @@
 # YouTube Downloader Telegram Bot
 
-Личный Telegram-бот для скачивания разрешённого контента с YouTube.
+A personal Telegram bot for downloading permitted content from YouTube.
 
-Возможности:
+## Features
 
-- видео в 360p, 480p, 720p или 1080p;
-- MP3 в 128, 192 или 320 kbps;
-- MP3 всех треков обычного плейлиста;
-- первые 1, 3, 5 или 10 песен из YouTube Mix/«Джем»;
-- `/stop` для остановки загрузки плейлиста;
-- примерный размер видео перед скачиванием и предупреждение о лимите Telegram в 50 МБ.
+- Download videos in 360p, 480p, 720p, or 1080p
+- Extract audio as MP3 in 128, 192, or 320 kbps
+- Download all available tracks from regular YouTube playlists as separate MP3 files
+- Download the first 1, 3, 5, or 10 tracks from YouTube Mix playlists
+- Stop an active playlist download with the `/stop` command
+- See estimated video file sizes before downloading
+- Get a warning when a video is likely to exceed Telegram's 50 MB upload limit
 
-## Установка
+## Requirements
 
-1. Установите [Python 3.11+](https://www.python.org/downloads/) и [FFmpeg](https://ffmpeg.org/download.html). Убедитесь, что команды `python --version` и `ffmpeg -version` работают в терминале.
-2. Создайте окружение и установите зависимости:
+- Python 3.11 or newer
+- FFmpeg installed and available in `PATH`
+- A Telegram bot token created with `@BotFather`
+
+## Installation
+
+1. Install [Python 3.11+](https://www.python.org/downloads/) and [FFmpeg](https://ffmpeg.org/download.html). Ensure that `python --version` and `ffmpeg -version` work in your terminal.
+2. Create a virtual environment and install dependencies:
 
    ```powershell
    py -m venv .venv
@@ -23,19 +30,19 @@
    pip install -r requirements.txt
    ```
 
-3. Скопируйте `.env.example` в `.env` и укажите токен от `@BotFather`:
+3. Copy `.env.example` to `.env` and add your token from `@BotFather`:
 
    ```powershell
    Copy-Item .env.example .env
    notepad .env
    ```
 
-4. Запустите бота:
+4. Run the bot:
 
    ```powershell
    python main.py
    ```
 
-Отправьте боту ссылку `youtube.com` или `youtu.be`, затем выберите формат кнопкой.
+Send the bot a `youtube.com` or `youtu.be` link, then choose a format from the buttons.
 
-> Соблюдайте правила YouTube и авторские права. Используйте бот только для контента, который вам разрешено скачивать.
+> Follow YouTube's Terms of Service and applicable copyright laws. Use this bot only for content you are allowed to download.
